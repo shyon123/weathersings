@@ -1,0 +1,23 @@
+Package: weathersings
+Title: Daily Temperature Forecasts and Swings from Open-Meteo
+Version: 0.1.0
+Authors@R: 
+    person("Shyon", "Ganguly", , "41273816+shyon123@users.noreply.github.com", role = c("aut", "cre"))
+Description: Retrieves daily temperature forecasts from the free Open-Meteo
+    API as tidy data frames, and plots daily highs or lows over time.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+Imports: 
+    ggplot2,
+    httr2,
+    tibble
+Config/roxygen2/version: 8.1.1
+Suggests: 
+    testthat (>= 3.0.0)
+Config/testthat/edition: 3
+Depends: 
+    R (>= 4.1.0)
+LazyData: true
+URL: https://github.com/shyon123/weathersings
+BugReports: https://github.com/shyon123/weathersings/issues
